@@ -1,0 +1,182 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #f5f6fa;
+}
+
+.container {
+  display: flex;
+}
+
+.sidebar {
+  width: 220px;
+  background: white;
+  height: 100vh;
+  padding: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: black;
+}
+
+.sidebar nav a.active {
+  background: #d1f2d9;
+  color: green;
+}
+
+.logout {
+  margin-top: 50px;
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+}
+
+.main {
+  flex: 1;
+  padding: 30px;
+}
+
+.top-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.top-bar input,
+.top-bar select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.tabela {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.header, .linha {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.5fr 1fr 1fr;
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  align-items: center;
+}
+
+.header {
+  font-weight: bold;
+  background: #fafafa;
+}
+
+.linha:hover {
+  background: #f9f9f9;
+}
+
+.badge {
+  background: #e0e7ff;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.status-ok {
+  background: #d1f2d9;
+  color: green;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.status-baixo {
+  background: #ffd6d6;
+  color: red;
+  padding: 4px 8px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+button {
+  padding: 5px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: red;
+  color: white;
+}
+
+.btn-edit {
+  background: orange;
+  color: white;
+}
+
+.form-container {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 500px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+.form-group input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-primary {
+  width: 100%;
+  background: green;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.acoes {
+  display: flex;
+  gap: 5px;
+}
+
+.btn-edit {
+  background: orange;
+  color: white;
+}
+
+.btn-delete {
+  background: red;
+  color: white;
+}
